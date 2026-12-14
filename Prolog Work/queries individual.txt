@@ -1,0 +1,30 @@
+c.
+g(victoria, george5).
+g(victoria, X).
+g(X, elizabeth2).
+likes(mary, X).
+f(0, X).
+f(3, X).
+double(4, Y).
+talkswith(bob, allen).
+talkswith(Who, allen).
+talkswith(X, Y).
+factorial(4, X).
+fib(5, X).
+member(b, [a,b,c]).
+member(z, [a,b,c]).
+append([english,russian], [spanish], L).
+append(X, Y, [1,2]).
+fcut(0, X).
+fcut(3, X).
+bsort([5,2,3,1], Ans).
+a.
+g(alexandra, X).
+likes(X, tom).
+f(-2, X).
+talkswith(mary, X).
+factorial(6, X).
+fib(10, X).
+member(X, [a,b,c]).
+append(X, [3], [1,2,3]).
+bsort([3,1,2,1], Ans).
