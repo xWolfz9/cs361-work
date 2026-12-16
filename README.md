@@ -6,7 +6,7 @@ Individual work for CS361 Programming Languages, Fall 2026.
 
 All the SML code from the slides.
 
-- Code: [sml-practice.sml](SML%20Work/swish.sml)
+- Code: [sml-practice.sml](SML%20Work/sml-practice.sml)
 
 Tested using [SOSML](https://sosml.org/editor?1&)
 
