@@ -14,7 +14,7 @@ Tested using [SOSML](https://sosml.org/editor?1&)
 
 All the Prolog code from the slides, tested with 30 queries in SWI-Prolog.
 
-- Code: [prolog_slides.pl](Prolog%20Work/prolog_slides.pl)
+- Code: [swish.pl](Prolog%20Work/swish.pl)
 - Tests, one query per line (30 queries): [Individual Queries](Prolog%20Work/queriesindividual.txt)
 - Tests, all 30 as one combined query: [Combined Queries](Prolog%20Work/queriesatonce.txt)
 
